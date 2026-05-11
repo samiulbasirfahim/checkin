@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "checkin",
+    "name": "CheckIN",
     "slug": "checkin",
     "version": "1.0.0",
     "scheme": "checkin",
@@ -34,7 +34,7 @@
       "typedRoutes": true,
       "tsconfigPaths": true
     },
-    "orientation": "portrait",
+    "orientation": "landscape",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
 

@@ -5,7 +5,7 @@ export const formSchema = z.object({
   gender: z.enum(['male', 'female', 'non_binary', 'other']),
   dateOfBirth: z.date(),
   pronouns: z.enum(['he_him', 'she_her', 'they_them', 'other']),
-  medicaId: z.string().regex(/^\d{12}$/, 'MEDICAID must be exactly 12 digits'),
+  medicaId: z.string().regex(/^\d{12}$/, 'MEDICAID must be exactly 12 digits').optional(),
   idCard: z.enum(['yes', 'no', 'lost']),
   insurance: z.enum(['humana', 'aetna', 'magellan', 'anthem', 'sentara', 'united', 'dont_know']),
   race: z.enum([
